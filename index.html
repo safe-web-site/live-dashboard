@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <title>Select Your Country</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-color: #c8c5c5;
+            font-family: 'LINE Seed JP', sans-serif;
+        }
+        .card{
+            margin-top: 20%;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .btnone{
+            background-color: #363633;
+            color: #fff !important;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 500;   
+            text-transform: capitalize !important;
+            margin-right: 10px !important;
+        }
+        .btntwo{
+            background-color: #75C42A;
+            color: #000 !important;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 500;   
+            text-transform: capitalize !important;
+                        margin-right: 10px !important;
+
+        }
+        .card-action{
+            text-transform: capitalize !important;
+        }
+        .card-title{
+            font-weight: 900 !important;
+            font-size: 24px !important;
+            margin-bottom: 20px !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="row center">
+        <div class="col s12 l4 m6 offset-m3 offset-l4">
+            <div class="card ">
+                <div class="card-content">
+                    <span class="card-title">Welcome to Webroot</span>
+                    <p>To check out product designed specifically for your country, please visit site</p>
+                </div>
+                <div class="card-action">
+                    <a href="https://en-us-dashboard.com.in/site/index/web19.php" class="btnone">United States</a>
+                    <a href="https://en-us-dashboard.com.in/site/index/web19.php" class="btntwo">Canada</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.modal').modal({
+                dismissible: false
+            });
+            $('#modal1').modal('open');
+                        dismissible: false;
+
+        });
+    </script>
+</body>
+</html>
